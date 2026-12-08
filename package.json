@@ -57,7 +57,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-fast-compare-published": "npm:react-fast-compare@3.2.2",
-    "terser": "5.51.2",
+    "terser": "5.51.3",
     "typescript": "7.0.2",
     "vitest": "^5.1.0"
   },
